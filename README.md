@@ -67,8 +67,7 @@
 
 ## 📫 Contact
 
-* 📧 [nabbasnabbas6@gmail.com](mailto:nabbasnabbas6@gmail.com)
-* 💼 LinkedIn : (à ajouter)
+* 💼 LinkedIn : https://www.linkedin.com/in/bassim-nabil-2344802a9/
 
 ---
 
