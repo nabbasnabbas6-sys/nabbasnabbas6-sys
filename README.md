@@ -43,7 +43,7 @@
 
 ## 📊 GitHub Stats
 
-![stats](https://github-readme-stats.vercel.app/api?username=nabbasnabbas6-sys\&show_icons=true\&theme=dark\&hide_border=true)
+![stats](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Fstreak-flame-updated-v0-3n46sx7a0e9b1.png%3Fwidth%3D283%26format%3Dpng%26auto%3Dwebp%26s%3D74253ccd745fc4cf470e99c589921ce4d83c4d10)
 
 ![streak](https://streak-stats.demolab.com?user=nabbasnabbas6-sys\&theme=dark\&hide_border=true)
 
