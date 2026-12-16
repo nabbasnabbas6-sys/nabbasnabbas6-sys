@@ -1,3 +1,13 @@
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=Nabil%20Bassim&fontSize=60&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Bannière" />
+</p>
+
+<p align="center">
+  <a href="https://nabbasnabbas6-sys.github.io/portfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=D%C3%A9veloppeur+Full+Stack+%F0%9F%92%BB;Desktop+%C2%B7+Web+%C2%B7+Mobile;Cr%C3%A9ateur+de+Presenly+%26+OrdoSina;Design+clean.+Build+smart.+Ship+fast." alt="Texte animé" />
+  </a>
+</p>
+
 # Salut, moi c'est Nabil Bassim 👋
 
 Développeur **Full Stack** basé à **Tlemcen, Algérie** 🇩🇿
@@ -64,6 +74,18 @@ Hero avec modèle 3D interactif, sections projets et formulaire de contact.
 
 ![Streak](https://streak-stats.demolab.com?user=nabbasnabbas6-sys&theme=tokyonight&hide_border=true)
 
+### 🧊 Mes contributions en 3D
+
+![Contributions 3D](./profile-3d-contrib/profile-night-rainbow.svg)
+
+### 🐍 Le serpent des contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nabbasnabbas6-sys/nabbasnabbas6-sys/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nabbasnabbas6-sys/nabbasnabbas6-sys/output/github-snake.svg" />
+  <img alt="Serpent des contributions" src="https://raw.githubusercontent.com/nabbasnabbas6-sys/nabbasnabbas6-sys/output/github-snake-dark.svg" />
+</picture>
+
 ---
 
 ## 🎯 En ce moment
@@ -75,3 +97,7 @@ Hero avec modèle 3D interactif, sections projets et formulaire de contact.
 ---
 
 ⭐ *Design clean. Build smart. Ship fast.*
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3b4261,100:1a1b27&height=120&section=footer" alt="" />
+</p>
