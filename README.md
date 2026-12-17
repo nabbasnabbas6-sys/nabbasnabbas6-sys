@@ -20,7 +20,7 @@ Je crée des **logiciels desktop**, des **applications web** et des **apps mobil
 
 ## 🚀 Projets phares
 
-### 📋 [Presenly](https://github.com/nabbasnabbas6-sys/Presenly) — présences par QR code, 100 % hors ligne
+### 📋 Presenly — présences par QR code, 100 % hors ligne
 Logiciel de bureau **Windows & Linux** : le PC du professeur crée son propre réseau Wi-Fi, les étudiants scannent un QR code et pointent depuis leur téléphone, sans Internet, sans compte, sans application à installer.
 `C#` `ASP.NET Core` `WPF` `GTK 4` `SQLite` `TypeScript`
 
@@ -39,6 +39,8 @@ App mobile pour le marché auto en Algérie : dépannage, garages, pièces, dash
 ### ✨ [Portfolio](https://github.com/nabbasnabbas6-sys/portfolio) — site personnel en 3D
 Hero avec modèle 3D interactif, sections projets et formulaire de contact.
 `Three.js` `Vite` `JavaScript` · 🔗 [Voir en ligne](https://nabbasnabbas6-sys.github.io/portfolio/)
+
+<a href="https://nabbasnabbas6-sys.github.io/portfolio/"><img src="assets/portfolio.png" alt="Aperçu du portfolio 3D" width="80%" /></a>
 
 ---
 
@@ -66,6 +68,10 @@ Hero avec modèle 3D interactif, sections projets et formulaire de contact.
 ---
 
 ## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=nabbasnabbas6-sys&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophées" />
+</p>
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=nabbasnabbas6-sys&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats GitHub" />
@@ -97,6 +103,8 @@ Hero avec modèle 3D interactif, sections projets et formulaire de contact.
 ---
 
 ⭐ *Design clean. Build smart. Ship fast.*
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=nabbasnabbas6-sys&label=Visites%20du%20profil&color=7aa2f7&style=flat" alt="Compteur de visites" /></p>
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3b4261,100:1a1b27&height=120&section=footer" alt="" />
