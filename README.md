@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=Nabil%20Bassim&fontSize=60&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Bannière" />
+  <a href="https://nabbasnabbas6-sys.github.io/portfolio/"><img width="100%" src="assets/banner.png" alt="Hi, I'm Bassim — portfolio" /></a>
 </p>
 
 <p align="center">
@@ -39,8 +39,6 @@ App mobile pour le marché auto en Algérie : dépannage, garages, pièces, dash
 ### ✨ [Portfolio](https://github.com/nabbasnabbas6-sys/portfolio) — site personnel en 3D
 Hero avec modèle 3D interactif, sections projets et formulaire de contact.
 `Three.js` `Vite` `JavaScript` · 🔗 [Voir en ligne](https://nabbasnabbas6-sys.github.io/portfolio/)
-
-<a href="https://nabbasnabbas6-sys.github.io/portfolio/"><img src="assets/portfolio.png" alt="Aperçu du portfolio 3D" width="80%" /></a>
 
 ---
 
