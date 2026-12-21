@@ -63,6 +63,35 @@ const bassim = {
   </tr>
 </table>
 
+### 🧪 Mini-projets
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/nabbasnabbas6-sys/gestion-stock-api">Gestion de stock API</a></h4>
+      <p>API REST : produits, entrées/sorties de stock, alertes de réapprovisionnement, Swagger. Tests d'intégration et CI.</p>
+      <p><code>C#</code> <code>ASP.NET Core 10</code> <code>EF Core</code> <code>xUnit</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📊 <a href="https://github.com/nabbasnabbas6-sys/suivi-depenses">Suivi de dépenses</a></h4>
+      <p>Dashboard : graphiques par catégorie et sur 6 mois, budget mensuel, export CSV.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Recharts</code> · 🔗 <a href="https://nabbasnabbas6-sys.github.io/suivi-depenses/">Démo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌤️ <a href="https://github.com/nabbasnabbas6-sys/meteo-app">Météo</a></h4>
+      <p>Recherche de ville avec autocomplétion, prévisions 24 h et 7 jours, favoris, géolocalisation.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>API REST</code> · 🔗 <a href="https://nabbasnabbas6-sys.github.io/meteo-app/">Démo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗂️ <a href="https://github.com/nabbasnabbas6-sys/kanban">Kanban</a></h4>
+      <p>Glisser-déposer natif, limites WIP, priorités, étiquettes, échéances, accessible au clavier.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>useReducer</code> · 🔗 <a href="https://nabbasnabbas6-sys.github.io/kanban/">Démo</a></p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 🛠️ Stack technique
