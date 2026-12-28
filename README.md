@@ -121,8 +121,8 @@ const bassim = {
 ## 📊 Activité GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nabbasnabbas6-sys&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26" alt="Stats GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabbasnabbas6-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Langages les plus utilisés" />
+  <img height="165" src="./assets/stats.svg" alt="Stats GitHub" />
+  <img height="165" src="./assets/langages.svg" alt="Langages les plus utilisés" />
 </p>
 
 <p align="center">
